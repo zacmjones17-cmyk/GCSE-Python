@@ -1,0 +1,26 @@
+#Casting explained
+num1 = "1"
+num2 = "2"
+total = num1 + num2
+
+print(total)
+
+#When adding strings, the + symbol
+#becomes a concatination symbol
+#this 'glues' strings together
+#Casting changes data types e.g.
+num1 = "1"
+num2 = "2"
+
+num1toInt = int(num1)
+num2toInt = int(num2)
+
+total = num1 + num2
+
+print(total)
+print(num1toInt + num2toInt)
+
+#We use casting a lot with input
+age = int(input("what is your age"))
+print(age)
+
