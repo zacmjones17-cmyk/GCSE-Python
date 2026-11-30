@@ -1,0 +1,6 @@
+def fifa47():
+    print("Career")
+    print("Tournament")
+    print("Online")
+
+fifa47()
