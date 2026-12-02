@@ -8,5 +8,31 @@ def menu():
 menu()
 
 
-#CH2 
+#CH4
 
+def minecraft():
+
+    print("Creative")
+    print("Survival")
+    print("Hardcore")
+    print("Adventure")
+    print("exit")
+
+    option = int(input("Enter"))
+
+    if option == 1:
+
+        print("Creative")
+    elif option == 2:
+        print("Survival")
+    elif option == 3:
+        print("Hardcore")
+    elif option == 4:
+        print("Adventure")
+    elif option == 5:
+        print("Exiting")
+
+    else:
+        print("error")
+
+minecraft()
